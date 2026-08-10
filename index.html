@@ -341,7 +341,7 @@
         <div class="header-content">
             <div style="display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap;">
                 <!-- اللوجو (على اليمين) -->
-                <img src="logo.jpg" alt="شعار الفارس" style="width: 260px; height: 260px; border-radius: 30px; border: 4px solid var(--warning); box-shadow: 0 8px 16px rgba(0,0,0,0.4); background-color: white; object-fit: cover; flex-shrink: 0;">
+                <img src="https://placehold.co/260x260/1e3a8a/ffffff?text=AlFares" onerror="this.onerror=null; this.src='logo.jpg';" alt="شعار الفارس" style="width: 260px; height: 260px; border-radius: 30px; border: 4px solid var(--warning); box-shadow: 0 8px 16px rgba(0,0,0,0.4); background-color: white; object-fit: cover; flex-shrink: 0;">
 
                 <!-- النصوص -->
                 <div style="display: flex; flex-direction: column; align-items: center; text-align: center;">
@@ -377,7 +377,7 @@
                 رجوع
             </button>
             <strong id="game-title">عنوان اللعبة</strong>
-            <span id="game-progress">1 / 25</span>
+            <span id="game-progress">1 / 20</span>
         </div>
         <div class="game-container" id="game-container">
             <!-- سيتم حقن الأسئلة هنا برمجياً -->
@@ -406,10 +406,11 @@
     </a>
 
 <script>
+    const LESSON_NAME = "القواعد النحوية: المفرد والمثنى والجمع";
     const allGamesData = [
         {
                 "id": "mcq_pmj_1",
-                "title": "المفرد والمثنى والجمع",
+                "title": "اختيار من متعدد",
                 "type": "mcq",
                 "desc": "تحديد نوع الكلمة حسب العدد",
                 "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2\"></path><circle cx=\"9\" cy=\"7\" r=\"4\"></circle><path d=\"M23 21v-2a4 4 0 0 0-3-3.87\"></path><path d=\"M16 3.13a4 4 0 0 1 0 7.75\"></path></svg>",
@@ -613,62 +614,12 @@
                                         "مجاهيد"
                                 ],
                                 "ans": 0
-                        },
-                        {
-                                "q": "جمع التكسير لكلمة (طالب) هو:",
-                                "options": [
-                                        "طلاب",
-                                        "طالبون",
-                                        "طالبان",
-                                        "طالبات"
-                                ],
-                                "ans": 0
-                        },
-                        {
-                                "q": "«قرأتُ كتابَين مفيدَين». كلمة (كتابين):",
-                                "options": [
-                                        "مثنى",
-                                        "مفرد",
-                                        "جمع مذكر سالم",
-                                        "جمع تكسير"
-                                ],
-                                "ans": 0
-                        },
-                        {
-                                "q": "علامة رفع المثنى هي:",
-                                "options": [
-                                        "الألف",
-                                        "الواو",
-                                        "الياء",
-                                        "الضمة"
-                                ],
-                                "ans": 0
-                        },
-                        {
-                                "q": "علامة رفع جمع المذكر السالم هي:",
-                                "options": [
-                                        "الواو",
-                                        "الألف",
-                                        "الياء",
-                                        "الكسرة"
-                                ],
-                                "ans": 0
-                        },
-                        {
-                                "q": "علامة رفع جمع المؤنث السالم هي:",
-                                "options": [
-                                        "الضمة",
-                                        "الألف",
-                                        "الواو",
-                                        "الياء"
-                                ],
-                                "ans": 0
                         }
                 ]
         },
         {
                 "id": "bubbles_pmj",
-                "title": "صنِّف الكلمة",
+                "title": "الفقاعات المتساقطة",
                 "type": "bubbles",
                 "desc": "لعبة الفقاعات المتساقطة",
                 "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21.21 15.89A10 10 0 1 1 8 2.83\"></path><path d=\"M22 12A10 10 0 0 0 12 2v10z\"></path></svg>",
@@ -876,8 +827,217 @@
                 ]
         },
         {
+                "id": "shooting_pmj",
+                "title": "التنشين والاصطياد",
+                "type": "shooting",
+                "desc": "لعبة اصطياد تصنيف الكلمة (مفرد/مثنى/جمع)",
+                "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><circle cx=\"12\" cy=\"12\" r=\"6\"></circle><circle cx=\"12\" cy=\"12\" r=\"2\"></circle></svg>",
+                "questions": [
+                        {
+                                "q": "«شاهدتُ طائرَين جميلَين». كلمة (طائرين):",
+                                "options": [
+                                        "مثنى",
+                                        "مفرد",
+                                        "جمع مذكر سالم",
+                                        "جمع تكسير"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "«الحدائقُ جميلةٌ». كلمة (الحدائق) نوعها:",
+                                "options": [
+                                        "جمع تكسير",
+                                        "مفرد",
+                                        "مثنى",
+                                        "جمع مؤنث سالم"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "«المهندسون ماهرون». نوع كلمة (المهندسون):",
+                                "options": [
+                                        "جمع مذكر سالم",
+                                        "مفرد",
+                                        "مثنى",
+                                        "جمع تكسير"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "«الوردتان جميلتان». نوع كلمة (الوردتان):",
+                                "options": [
+                                        "مثنى",
+                                        "مفرد",
+                                        "جمع",
+                                        "جمع تكسير"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "«الفائزاتُ سعيداتٌ». نوع كلمة (الفائزات):",
+                                "options": [
+                                        "جمع مؤنث سالم",
+                                        "مفرد",
+                                        "مثنى",
+                                        "جمع تكسير"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "مثنى كلمة (نافذة):",
+                                "options": [
+                                        "نافذتان",
+                                        "نوافذ",
+                                        "نافذون",
+                                        "نافذات"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "جمع تكسير لكلمة (رجل):",
+                                "options": [
+                                        "رجال",
+                                        "رجلان",
+                                        "رجلون",
+                                        "رجلات"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "جمع مذكر سالم لكلمة (ناجح):",
+                                "options": [
+                                        "ناجحون",
+                                        "نجاح",
+                                        "ناجحان",
+                                        "ناجحات"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "جمع مؤنث سالم لكلمة (ناجحة):",
+                                "options": [
+                                        "ناجحات",
+                                        "ناجحون",
+                                        "ناجحتان",
+                                        "نواجح"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "«الطفلُ نائمٌ». كلمة (الطفل):",
+                                "options": [
+                                        "مفرد",
+                                        "مثنى",
+                                        "جمع مذكر سالم",
+                                        "جمع تكسير"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "«الأطفالُ نائمونَ». نوع كلمة (الأطفال):",
+                                "options": [
+                                        "جمع تكسير",
+                                        "جمع مذكر سالم",
+                                        "مثنى",
+                                        "مفرد"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "«سيارتانِ سريعتانِ». نوع كلمة (سيارتان):",
+                                "options": [
+                                        "مثنى",
+                                        "مفرد",
+                                        "جمع مؤنث سالم",
+                                        "جمع تكسير"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "«الحقائبُ ثقيلةٌ». نوع كلمة (الحقائب):",
+                                "options": [
+                                        "جمع تكسير",
+                                        "مفرد",
+                                        "مثنى",
+                                        "جمع مذكر سالم"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "جمع كلمة (نجم) جمع تكسير:",
+                                "options": [
+                                        "نجوم",
+                                        "نجمان",
+                                        "نجمون",
+                                        "نجمات"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "جمع كلمة (بطل) جمع تكسير:",
+                                "options": [
+                                        "أبطال",
+                                        "بطلان",
+                                        "بطلون",
+                                        "بطلات"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "مثنى كلمة (بطلة):",
+                                "options": [
+                                        "بطلتان",
+                                        "بطلات",
+                                        "أبطال",
+                                        "بطلون"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "«الأميراتُ جميلاتٌ». نوع كلمة (الأميرات):",
+                                "options": [
+                                        "جمع مؤنث سالم",
+                                        "مفرد",
+                                        "مثنى",
+                                        "جمع تكسير"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "«الأميرانِ شجاعانِ». نوع كلمة (الأميران):",
+                                "options": [
+                                        "مثنى",
+                                        "مفرد",
+                                        "جمع مذكر سالم",
+                                        "جمع تكسير"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "جمع كلمة (كتاب) جمع تكسير:",
+                                "options": [
+                                        "كتب",
+                                        "كتابان",
+                                        "كتابون",
+                                        "كتابات"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "«الكتبُ مفيدةٌ». نوع كلمة (الكتب):",
+                                "options": [
+                                        "جمع تكسير",
+                                        "مفرد",
+                                        "مثنى",
+                                        "جمع مؤنث سالم"
+                                ],
+                                "ans": 0
+                        }
+                ]
+        },
+        {
                 "id": "tf_pmj",
-                "title": "صح أم خطأ (المفرد والمثنى والجمع)",
+                "title": "صح وخطأ",
                 "type": "true_false",
                 "desc": "هل التصنيف صحيح أم خاطئ؟",
                 "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 11.08V12a10 10 0 1 1-5.93-9.14\"></path><polyline points=\"22 4 12 14.01 9 11.01\"></polyline></svg>",
@@ -1001,12 +1161,52 @@
                                         "خطأ"
                                 ],
                                 "ans": 0
+                        },
+                        {
+                                "q": "جمع المذكر السالم لكلمة (فائز) هو (فائزون).",
+                                "options": [
+                                        "صح",
+                                        "خطأ"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "مثنى كلمة (نجمة) هو (نجمتان).",
+                                "options": [
+                                        "صح",
+                                        "خطأ"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "كلمة (رجال) مثنى.",
+                                "options": [
+                                        "صح",
+                                        "خطأ"
+                                ],
+                                "ans": 1
+                        },
+                        {
+                                "q": "جمع كلمة (شجرة) جمع تكسير هو (أشجار).",
+                                "options": [
+                                        "صح",
+                                        "خطأ"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "كلمة (المهندسون) مفرد.",
+                                "options": [
+                                        "صح",
+                                        "خطأ"
+                                ],
+                                "ans": 1
                         }
                 ]
         },
         {
                 "id": "mcq2_pmj",
-                "title": "تحدي الأبطال",
+                "title": "تحدي العباقرة",
                 "type": "mcq",
                 "desc": "تطبيق القواعد في جمل من النص",
                 "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z\"></path><line x1=\"16\" y1=\"8\" x2=\"2\" y2=\"22\"></line><line x1=\"17.5\" y1=\"15\" x2=\"9\" y2=\"6.5\"></line></svg>",
@@ -1158,6 +1358,56 @@
                                         "الجوائز",
                                         "الجائزات",
                                         "الجائزون"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "حوّل الجملة (الفتاةُ مجتهدةٌ) إلى صيغة الجمع الصحيحة:",
+                                "options": [
+                                        "الفتياتُ مجتهداتٌ",
+                                        "الفتاتانِ مجتهدتانِ",
+                                        "الفتاةُ مجتهداتٌ",
+                                        "الفتيات مجتهدون"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "حوّل الجملة (الولدُ نشيطٌ) إلى صيغة المثنى:",
+                                "options": [
+                                        "الولدانِ نشيطانِ",
+                                        "الأولادُ نشيطونَ",
+                                        "الولدُ نشيطانِ",
+                                        "الأولاد نشيطات"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "أي مما يلي مفرد؟",
+                                "options": [
+                                        "قلم",
+                                        "أقلام",
+                                        "أقلامان",
+                                        "قلمون"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "أي الكلمات التالية جمعها جمع تكسير وليس سالمًا؟",
+                                "options": [
+                                        "رجال",
+                                        "معلمون",
+                                        "فائزات",
+                                        "لاعبان"
+                                ],
+                                "ans": 0
+                        },
+                        {
+                                "q": "«حضر المعلمُ والمعلمانِ والمعلمونَ الاجتماعَ». عدد صيغ العدد المستخدمة في الجملة:",
+                                "options": [
+                                        "ثلاث صيغ (مفرد ومثنى وجمع)",
+                                        "صيغتان فقط",
+                                        "صيغة واحدة",
+                                        "أربع صيغ"
                                 ],
                                 "ans": 0
                         }
@@ -1324,6 +1574,10 @@
             summaryHTML += `<p style="color: var(--success); font-size: 1.5rem; font-weight: bold; margin-top: 20px;">أداء مثالي! لم تخطئ في أي سؤال 🌟</p>`;
         }
 
+        lastScore = score;
+        lastTotal = currentQuestions.length;
+        lastGameTitle = currentGame.title;
+
         gc.innerHTML = `
             <div style="text-align:center; padding: 40px 20px; background: white; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.1);">
                 <div style="display:flex; justify-content:center; margin-bottom: 20px;">
@@ -1332,9 +1586,39 @@
                 <h2 style="color: var(--primary); margin-bottom: 10px; font-size:2rem; font-weight:800;">انتهت اللعبة!</h2>
                 <p style="font-size: 1.4rem; margin-bottom: 10px; color:#64748b; font-weight:bold;">نتيجتك: ${score} من ${currentQuestions.length}</p>
                 ${summaryHTML}
-                <button class="btn" style="font-size:1.2rem; padding:15px 30px; margin-top: 30px;" onclick="returnToMenu()">العودة للقائمة الرئيسية</button>
+
+                <div style="margin-top: 30px; background: #f0fdf4; padding: 20px 15px; border-radius: 15px; border: 2px dashed #25D366;">
+                    <p style="font-weight: 800; color: var(--primary); font-size: 1.15rem; margin-bottom: 12px;">📱 أرسل نتيجتك للأستاذ خالد عبر واتساب</p>
+                    <input type="text" id="student-name-input" placeholder="اكتب اسمك هنا" style="width:100%; max-width:320px; padding:12px 16px; border-radius:12px; border:2px solid #cbd5e1; font-family:'Cairo',sans-serif; font-size:1.1rem; text-align:center; margin-bottom:15px; outline:none;">
+                    <br>
+                    <button class="btn" style="background: linear-gradient(to bottom, #25D366, #128C7E); border-bottom-color: #0c6b5d; font-size:1.1rem; padding: 14px 28px; display:inline-flex; align-items:center; gap:10px;" onclick="sendResultToWhatsapp()">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.656.843 5.12 2.26 7.15L.626 24l5.01-1.61c1.983 1.25 4.27 1.91 6.395 1.91 6.646 0 12.03-5.385 12.03-12.031S18.677 0 12.031 0zm6.544 17.202c-.273.766-1.58 1.464-2.185 1.503-.56.035-1.28.23-4.085-.86-3.39-1.32-5.59-4.78-5.736-4.97-.145-.19-1.37-1.82-1.37-3.475 0-1.655.857-2.47 1.164-2.8.307-.33.67-.413.89-.413.22 0 .44 0 .633.01.205.01.482-.08.736.53.264.634.904 2.203.984 2.366.08.163.133.353.033.553-.1.2-.153.326-.307.506-.154.18-.32.38-.453.506-.153.153-.314.316-.134.626.18.31.8 1.32 1.71 2.13.176.157.363.31.558.45 1.05.76 1.83 1.05 2.13 1.18.3.13.474.11.652-.09.18-.205.766-.893.97-1.2.204-.307.41-.256.69-.153.28.103 1.77.836 2.074.99.304.153.506.23.582.356.076.126.076.73-.197 1.496z"/></svg>
+                        إرسال النتيجة
+                    </button>
+                </div>
+
+                <div>
+                    <button class="btn" style="font-size:1.2rem; padding:15px 30px; margin-top: 20px;" onclick="returnToMenu()">العودة للقائمة الرئيسية</button>
+                </div>
             </div>
         `;
+    }
+
+    // --- إرسال النتيجة عبر واتساب ---
+    let lastScore = 0, lastTotal = 0, lastGameTitle = '';
+    function sendResultToWhatsapp() {
+        const input = document.getElementById('student-name-input');
+        const name = input ? input.value.trim() : '';
+        if (!name) {
+            input.style.border = '2px solid var(--danger)';
+            input.placeholder = 'من فضلك اكتب اسمك أولاً!';
+            input.focus();
+            return;
+        }
+        const lessonName = (typeof LESSON_NAME !== 'undefined') ? LESSON_NAME : document.title;
+        const msg = `مرحبًا أستاذ خالد 🌟\nأنا الطالب/ـة: ${name}\nالدرس: ${lessonName}\nاللعبة: ${lastGameTitle}\nنتيجتي: ${lastScore} من ${lastTotal}`;
+        const url = `https://wa.me/201201113833?text=${encodeURIComponent(msg)}`;
+        window.open(url, '_blank');
     }
 
     function startGame(gameData) {
@@ -1499,7 +1783,7 @@
             let topPos = -100 - (Math.random() * 80);
             bubble.style.top = topPos + 'px';
             
-            let speed = 0.3 + Math.random() * 0.3; 
+            let speed = 0.55 + Math.random() * 0.45; 
 
             bubble.onclick = () => {
                 if (isAnswered) return;
